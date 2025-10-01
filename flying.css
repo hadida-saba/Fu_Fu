@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.bg{
+    width: 100%; 
+    padding-bottom: 3rem;
+    display: flex;
+    justify-content: right;
+    bottom: 0px;
+}
+
+.flying{
+    position: absolute;
+    transition: transform 2s;
+    transform-origin: left center;
+    transform: transform 1s ease;
+    border-radius: 400px;
+}
+
+.flying:hover {
+    transform: rotate(-35deg) translateX(-800px) translateY(-80%);
+}
+
+.fu{
+    font-size: xx-large;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    text-align: right;
+    margin-top: 1rem;
+    margin-right: 2rem;
+    color: mediumblue;
+}
+
+.hia{
+    font-size: medium;
+    color: rgb(255, 3, 3);
+}
